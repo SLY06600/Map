@@ -1,0 +1,69 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+out/
+publish/
+*.log
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Node/npm
+node_modules/
+jspm_packages/
+
+# User-specific / local env
+*.user
+*.userprefs
+*.local
+.env
+.env.local
+.env*
+
+# Test results
+TestResults/
+
+# Misc
+*.dbmdl
+*.nuproj
+
+# Ignore publish output
+publish/
+
+# JetBrains Rider caches
+.idea/
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore logs
+*.log
